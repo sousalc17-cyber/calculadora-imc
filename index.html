@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora de IMC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="cartao">
+    <h1>Calculadora de IMC</h1>
+    <p class="subtitulo">
+      Informe seu peso e sua altura para calcular o Índice de Massa Corporal.
+    </p>
+
+    <form id="form-imc" novalidate>
+      <div class="campo">
+        <label for="peso">Peso (kg)</label>
+        <input
+          id="peso"
+          name="peso"
+          type="text"
+          inputmode="decimal"
+          autocomplete="off"
+          placeholder="Ex.: 70,5"
+          aria-required="true"
+          aria-describedby="erro-peso"
+        >
+        <p class="erro" id="erro-peso"></p>
+      </div>
+
+      <div class="campo">
+        <label for="altura">Altura (m)</label>
+        <input
+          id="altura"
+          name="altura"
+          type="text"
+          inputmode="decimal"
+          autocomplete="off"
+          placeholder="Ex.: 1,75"
+          aria-required="true"
+          aria-describedby="erro-altura"
+        >
+        <p class="erro" id="erro-altura"></p>
+      </div>
+
+      <button type="submit">Calcular IMC</button>
+    </form>
+
+    <div class="resultado" id="resultado" aria-live="polite"></div>
+  </main>
+
+  <script src="imc.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
